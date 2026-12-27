@@ -17,7 +17,7 @@ sesi fokus 25 menit, istirahat pendek 5 menit, dan istirahat panjang 15 menit se
 |---|---|
 | 🌐 Aplikasi web (bisa dibuka dari HP/laptop mana pun) | https://rosyidmuzakiputro65.github.io/focura-pomodoro/ |
 | 💻 Repositori | https://github.com/rosyidmuzakiputro65/focura-pomodoro |
-| 📱 APK Android | (https://github.com/rosyidmuzakiputro65/focura-pomodoro/commits/v1.0.0) |
+| 📱 APK Android |(https://github.com/rosyidmuzakiputro65/focura-pomodoro/releases/tag/v1.0.0) |
 
 Akun demo: **demo@focura.app / demo123** (tombol "Isi akun demo" di halaman login), atau masuk dengan akun Google.
 
